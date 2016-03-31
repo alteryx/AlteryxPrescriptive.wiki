@@ -26,9 +26,10 @@ There are two parts of the report:
 - *Objective Coefficient*: the original coefficient for each decision variable in the object function.
 - *Allowable Increase*:  the maximum increase possible to maintain the same final solution.
 - *Allowable Decrease*: the maximum decrease possible to maintain the same final solution.
+
 **Constraints:** Study how the change of the constraint equation RHS affects the final solution. 
 * *Final Value*: final values of LHS of constraints, computed with the final solution.
-* *Shadow Price: *the unit the optimal objective will increase, if the Constraint R.H increases by 1 unit.  
+* *Shadow Price*: the unit the optimal objective will increase, if the Constraint R.H increases by 1 unit.  
 * *Constraint R.H.Side*: the original value of RHS in the constraint equations.
 * *Allowable Increase*:  the maximum increase possible to maintain the same final solution.
 * *Allowable Decrease*: the maximum decrease possible to maintain the same final solution.
