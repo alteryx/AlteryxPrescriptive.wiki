@@ -20,7 +20,7 @@ There are two parts of the report:
 - Variable Cells
 - Constraints
 
-**Variable Cells:  **Study how the change of the coefficients in objective function affects the final solution.
+**Variable Cells:** Study how the change of the coefficients in objective function affects the final solution.
 - *Final Value*: final solution for each decision variable, based on the original problem setup.
 - *Reduced Cost* (*opportunity cost*): the unit the optimal objective will increase, if the coefficient increases by 1 unit. 
 - *Objective Coefficient*: the original coefficient for each decision variable in the object function.
@@ -43,7 +43,7 @@ The report also includes two parts:
 * Column (corresponding to “Variable Cells” in Excel Solver)
 The red box denotes the report features that correspond to Excel Solver.
 
-**Row **(Constraints): 
+**Row**(Constraints): 
 * Activity ↔ Final Value (of the row's LHS)
 * Marginal ↔ Shadow Price
 * Lower bound / Upper bound  ↔Constraint R.H. Side
