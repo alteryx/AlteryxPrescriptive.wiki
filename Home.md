@@ -13,7 +13,9 @@ Thus, we won't have sensitivity analysis for
 
 ### Sensitivity analysis in Excel Solver
 An example:
+
 ![sen_excel](http://imgur.com/qFduiYr)
+
 There are two parts of the report:
 * Variable Cells
 * Constraints
