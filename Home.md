@@ -14,7 +14,7 @@ Thus, we won't have sensitivity analysis for
 ### Sensitivity analysis in Excel Solver
 An example:
 
-![sen_excel](http://imgur.com/qFduiYr)
+![sen_excel](http://imgur.com/qFduiYr.png)
 
 There are two parts of the report:
 - Variable Cells
@@ -37,7 +37,7 @@ There are two parts of the report:
 ### Sensitivity analysis in GLPK via glpkAPI
 Sensitivity report from GLPK offers more information than Excel Solver. Here's the report on the same linear programming problem.
 
-![](http://imgur.com/UZsXt7A)
+![](http://imgur.com/UZsXt7A.png)
 
 The report also includes two parts:
 * Row ( corresponding to “Constraint” in Excel Solver)
