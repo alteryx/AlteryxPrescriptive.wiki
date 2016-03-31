@@ -13,3 +13,4 @@ Thus, we won't have sensitivity analysis for
 
 ### Sensitivity analysis in Excel Solver
 An example:
+![](file:///C:/Users/kliu/Pictures/sen.png)
