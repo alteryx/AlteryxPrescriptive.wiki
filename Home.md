@@ -35,6 +35,7 @@ There are two parts of the report:
 
 ### Sensitivity analysis in GLPK via glpkAPI
 Sensitivity report from GLPK offers more information than Excel Solver. Here's the report on the same linear programming problem.
+
 ![](http://imgur.com/UZsXt7A)
 
 The report also includes two parts:
