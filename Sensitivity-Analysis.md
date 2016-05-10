@@ -59,3 +59,8 @@ The red box denotes the report features that correspond to Excel Solver.
 * Obj coef range ↔ Allowable Increase & Allowable Decrease
     * The first row: lower range = Objective Coefficient - Allowable Decrease
     * The second row: upper range = Objective Coefficient + Allowable Increase
+
+__References__
+
+1. [GLPK Sensitivity](http://www.montefiore.ulg.ac.be/~smathieu/optim/glpk-sensitivity.pdf)
+2. [Managerial Interpretation of Sensitivity Analysis](http://faculty.insead.edu/delquie/msp/Download%20Slides/MSP%20Session03.pdf)
