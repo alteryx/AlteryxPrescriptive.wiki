@@ -64,3 +64,4 @@ __References__
 
 1. [GLPK Sensitivity](http://www.montefiore.ulg.ac.be/~smathieu/optim/glpk-sensitivity.pdf)
 2. [Managerial Interpretation of Sensitivity Analysis](http://faculty.insead.edu/delquie/msp/Download%20Slides/MSP%20Session03.pdf)
+3. http://www.pblpathways.com/fm/simplex_sensitivity.pdf
